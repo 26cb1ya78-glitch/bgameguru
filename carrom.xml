@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game name="Carrom">
+  <description>A tabletop game where players flick a striker to pocket coins.</description>
+  <rules>
+    <rule id="1">Flick the striker from behind your baseline.</rule>
+    <rule id="2">Pocket your own coin to play again.</rule>
+    <rule id="3">Cover the queen right after pocketing it.</rule>
+  </rules>
+  <tips>
+    <tip>Break the circle of coins with a strong first shot.</tip>
+    <tip>Pocket your own coins before going for the queen.</tip>
+    <tip>Keep the striker away from the pockets to avoid fouls.</tip>
+  </tips>
+</game>

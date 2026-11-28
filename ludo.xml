@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ludo>
+  <game name="Ludo" players="2-4" tokensPerPlayer="4">
+    <description>A race game where players move tokens around the board to reach the centre.</description>
+    <rules>
+      <rule id="1">Roll a 6 to bring a token out of the yard.</rule>
+      <rule id="2">Landing on an opponent sends their token back home.</rule>
+      <rule id="3">An exact roll is needed to reach the centre.</rule>
+    </rules>
+    <tips>
+      <tip>Keep tokens on safe squares when opponents are close behind.</tip>
+      <tip>Capture opponents whenever it is safe to do so.</tip>
+      <tip>Bring out more than one token early so you have choices.</tip>
+      <tip>Block opponents by placing two tokens together if your rules allow.</tip>
+    </tips>
+  </game>
+</ludo>

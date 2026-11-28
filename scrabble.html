@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrabble | BGameguru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔤 Learn Scrabble</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chess.html">Chess</a></li>
+        <li><a href="carrom.html">Carrom</a></li>
+        <li><a href="ludo.html">Ludo</a></li>
+        <li><a href="scrabble.html">Scrabble</a></li>
+        <li><a href="tictactoe.html">Tic Tac Toe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>What is Scrabble?</h2>
+      <p>Scrabble is a word game for 2–4 players. You build words on a 15×15 board using letter tiles. Each letter has a point value, and special squares multiply your score.</p>
+    </section>
+    <section class="card">
+      <h2>Rules (click to open)</h2>
+      <div id="rules">
+        <article class="rule"><button class="rule-btn">1. Setup</button><div class="rule-body"><ul><li>Each player draws 7 tiles from the bag.</li><li>The first word must cross the centre star square.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">2. Playing</button><div class="rule-body"><ul><li>Words go left to right or top to bottom.</li><li>Every new word must connect to words already on the board.</li><li>You may swap tiles instead of playing, but you lose your turn.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">3. Scoring</button><div class="rule-body"><ul><li>Add up the tile values of the word.</li><li>Double/Triple Letter squares multiply one tile.</li><li>Double/Triple Word squares multiply the whole word.</li><li>Using all 7 tiles in one turn gives a 50-point bonus.</li></ul></div></article>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Word Score Calculator</h2>
+      <form id="wordForm" novalidate>
+        <label for="word">Enter a word:</label>
+        <input type="text" id="word" placeholder="e.g. QUIZ" maxlength="15">
+        <label for="mult">Word square:</label>
+        <select id="mult"><option value="1">Normal</option><option value="2">Double Word</option><option value="3">Triple Word</option></select>
+        <button type="submit">Calculate</button>
+      </form>
+      <p id="wordError" class="error"></p>
+      <p id="wordResult"></p>
+    </section>
+    <section class="card">
+      <h2>Interactive Board: click any square</h2>
+      <div id="scrabbleBoard" class="scrabble-board"></div>
+      <p id="scrabbleInfo" class="board-info">Click any square to see its bonus.</p>
+    </section>
+    <section class="card">
+      <h2>Letter Values</h2>
+      <table>
+        <thead><tr><th>Points</th><th>Letters</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>A E I L N O R S T U</td></tr><tr><td>2</td><td>D G</td></tr>
+          <tr><td>3</td><td>B C M P</td></tr><tr><td>4</td><td>F H V W Y</td></tr>
+          <tr><td>5</td><td>K</td></tr><tr><td>8</td><td>J X</td></tr><tr><td>10</td><td>Q Z</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2>Strategy Tips</h2>
+      <button id="tipBtn" data-xml="scrabble.xml">Show a Random Tip</button>
+      <p id="tipText">Click the button to load a tip from the XML file.</p>
+    </section>
+    <section class="card">
+      <h2>Test Yourself</h2>
+      <form id="quizForm" novalidate data-answers='{"q1":"b","q2":"a","q3":"c"}'>
+        <label for="pname">Your name:</label>
+        <input type="text" id="pname" placeholder="Enter your name">
+        <fieldset><legend>Q1. How many tiles does each player start with?</legend>
+          <label><input type="radio" name="q1" value="a"> 5</label>
+          <label><input type="radio" name="q1" value="b"> 7</label>
+          <label><input type="radio" name="q1" value="c"> 9</label>
+        </fieldset>
+        <fieldset><legend>Q2. How many bonus points for using all 7 tiles?</legend>
+          <label><input type="radio" name="q2" value="a"> 50</label>
+          <label><input type="radio" name="q2" value="b"> 10</label>
+          <label><input type="radio" name="q2" value="c"> 100</label>
+        </fieldset>
+        <fieldset><legend>Q3. How many points is the letter Q worth?</legend>
+          <label><input type="radio" name="q3" value="a"> 5</label>
+          <label><input type="radio" name="q3" value="b"> 8</label>
+          <label><input type="radio" name="q3" value="c"> 10</label>
+        </fieldset>
+        <button type="submit">Submit Quiz</button>
+        <p id="error" class="error"></p>
+        <p id="result"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 BGameguru</p></footer>
+  <script src="common.js"></script>
+  <script src="scrabble.js"></script>
+</body>
+</html>

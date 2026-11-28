@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrom | BGameguru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔴 Learn Carrom</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chess.html">Chess</a></li>
+        <li><a href="carrom.html">Carrom</a></li>
+        <li><a href="ludo.html">Ludo</a></li>
+        <li><a href="scrabble.html">Scrabble</a></li>
+        <li><a href="tictactoe.html">Tic Tac Toe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>What is Carrom?</h2>
+      <p>Carrom is a tabletop game for 2 or 4 players. You flick a striker to pocket your coins (9 white or 9 black) and the red queen into the four corner pockets.</p>
+    </section>
+    <section class="card">
+      <h2>Rules (click to open)</h2>
+      <div id="rules">
+        <article class="rule"><button class="rule-btn">1. Setup</button><div class="rule-body"><ul><li>Place the queen in the centre with the 18 coins around it in a circle.</li><li>One player takes white coins, the other takes black.</li><li>The player who breaks plays white.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">2. Playing</button><div class="rule-body"><ul><li>Flick the striker from behind your baseline only.</li><li>Pocket your own coin to take another turn.</li><li>Pocketing the opponent's coin gives them that coin and ends your turn.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">3. The queen</button><div class="rule-body"><ul><li>Pocket the queen, then you must cover it by pocketing one of your own coins on the same turn.</li><li>If you fail to cover it, the queen returns to the centre.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">4. Fouls</button><div class="rule-body"><ul><li>Pocketing the striker is a foul: return one pocketed coin to the board.</li><li>The striker must not touch the baseline circles when hitting.</li></ul></div></article>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Interactive Board: click any part</h2>
+      <div id="carromBoard" class="carrom-board"></div>
+      <p id="carromInfo" class="board-info">Click a coin, a pocket or a line to see what it does.</p>
+    </section>
+    <section class="card">
+      <h2>Score Tracker (game ends at 25 points)</h2>
+      <form id="scoreForm" novalidate>
+        <label for="coins">Opponent's coins left on board (0-9):</label>
+        <input type="number" id="coins" min="0" max="9" placeholder="e.g. 4">
+        <label for="queen">Did you cover the queen?</label>
+        <select id="queen"><option value="0">No</option><option value="3">Yes (+3)</option></select>
+        <button type="submit">Add to Total</button>
+        <button type="button" id="resetScore">Reset</button>
+      </form>
+      <p id="scoreError" class="error"></p>
+      <p>Total score: <strong id="total">0</strong> / 25</p>
+      <p id="scoreMsg"></p>
+    </section>
+    <section class="card">
+      <h2>Quick Reference</h2>
+      <table>
+        <thead><tr><th>Item</th><th>Points</th></tr></thead>
+        <tbody>
+          <tr><td>Each opponent coin left on the board</td><td>1</td></tr>
+          <tr><td>Queen (when covered)</td><td>3</td></tr>
+          <tr><td>Winning total</td><td>25</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2>Strategy Tips</h2>
+      <button id="tipBtn" data-xml="carrom.xml">Show a Random Tip</button>
+      <p id="tipText">Click the button to load a tip from the XML file.</p>
+    </section>
+    <section class="card">
+      <h2>Test Yourself</h2>
+      <form id="quizForm" novalidate data-answers='{"q1":"b","q2":"c","q3":"a"}'>
+        <label for="pname">Your name:</label>
+        <input type="text" id="pname" placeholder="Enter your name">
+        <fieldset><legend>Q1. How many coins does each player have?</legend>
+          <label><input type="radio" name="q1" value="a"> Five</label>
+          <label><input type="radio" name="q1" value="b"> Nine</label>
+          <label><input type="radio" name="q1" value="c"> Twelve</label>
+        </fieldset>
+        <fieldset><legend>Q2. What colour is the queen?</legend>
+          <label><input type="radio" name="q2" value="a"> Black</label>
+          <label><input type="radio" name="q2" value="b"> White</label>
+          <label><input type="radio" name="q2" value="c"> Red</label>
+        </fieldset>
+        <fieldset><legend>Q3. What must you do after pocketing the queen?</legend>
+          <label><input type="radio" name="q3" value="a"> Cover it</label>
+          <label><input type="radio" name="q3" value="b"> Skip a turn</label>
+          <label><input type="radio" name="q3" value="c"> Nothing</label>
+        </fieldset>
+        <button type="submit">Submit Quiz</button>
+        <p id="error" class="error"></p>
+        <p id="result"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 BGameguru</p></footer>
+  <script src="common.js"></script>
+  <script src="carrom.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess | BGameguru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>♟ Learn Chess</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chess.html">Chess</a></li>
+        <li><a href="carrom.html">Carrom</a></li>
+        <li><a href="ludo.html">Ludo</a></li>
+        <li><a href="scrabble.html">Scrabble</a></li>
+        <li><a href="tictactoe.html">Tic Tac Toe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>What is Chess?</h2>
+      <p>Chess is a strategy game for two players on an 8×8 board. Each player has 16 pieces, and the goal is to trap the opponent's king (checkmate).</p>
+    </section>
+    <section class="card">
+      <h2>Rules (click to open)</h2>
+      <div id="rules">
+        <article class="rule"><button class="rule-btn">1. Setup</button><div class="rule-body"><ul><li>White always moves first.</li><li>Each player has 1 king, 1 queen, 2 rooks, 2 bishops, 2 knights and 8 pawns.</li><li>The bottom-right square must be a light square.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">2. Special moves</button><div class="rule-body"><ul><li>Castling: king and rook move together if neither has moved.</li><li>En passant: a pawn captures a pawn that just moved two squares.</li><li>Promotion: a pawn reaching the last row becomes any piece.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">3. Check and checkmate</button><div class="rule-body"><ul><li>Check: the king is under attack and must escape.</li><li>Checkmate: the king cannot escape, so the game ends.</li><li>Stalemate: no legal move but not in check, so it is a draw.</li></ul></div></article>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Interactive Board: click any piece</h2>
+      <div id="board" class="chess-board"></div>
+      <p id="pieceInfo">Click a piece to learn how it moves.</p>
+    </section>
+    <section class="card">
+      <h2>Piece Values</h2>
+      <table>
+        <thead><tr><th>Piece</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Pawn</td><td>1</td></tr><tr><td>Knight / Bishop</td><td>3</td></tr>
+          <tr><td>Rook</td><td>5</td></tr><tr><td>Queen</td><td>9</td></tr>
+          <tr><td>King</td><td>Priceless</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2>Strategy Tips</h2>
+      <button id="tipBtn" data-xml="chess.xml">Show a Random Tip</button>
+      <p id="tipText">Click the button to load a tip from the XML file.</p>
+    </section>
+    <section class="card">
+      <h2>Test Yourself</h2>
+      <form id="quizForm" novalidate data-answers='{"q1":"c","q2":"a","q3":"b"}'>
+        <label for="pname">Your name:</label>
+        <input type="text" id="pname" placeholder="Enter your name">
+        <fieldset><legend>Q1. Which colour moves first?</legend>
+          <label><input type="radio" name="q1" value="a"> Black</label>
+          <label><input type="radio" name="q1" value="b"> Either</label>
+          <label><input type="radio" name="q1" value="c"> White</label>
+        </fieldset>
+        <fieldset><legend>Q2. How many pawns does each player have?</legend>
+          <label><input type="radio" name="q2" value="a"> Eight</label>
+          <label><input type="radio" name="q2" value="b"> Six</label>
+          <label><input type="radio" name="q2" value="c"> Ten</label>
+        </fieldset>
+        <fieldset><legend>Q3. Which piece is worth 9 points?</legend>
+          <label><input type="radio" name="q3" value="a"> Rook</label>
+          <label><input type="radio" name="q3" value="b"> Queen</label>
+          <label><input type="radio" name="q3" value="c"> Bishop</label>
+        </fieldset>
+        <button type="submit">Submit Quiz</button>
+        <p id="error" class="error"></p>
+        <p id="result"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 BGameguru</p></footer>
+  <script src="common.js"></script>
+  <script src="chess.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game name="Tic Tac Toe">
+  <description>A two-player game on a 3x3 grid where three in a row wins.</description>
+  <rules>
+    <rule id="1">X goes first.</rule>
+    <rule id="2">Players take turns placing one mark.</rule>
+    <rule id="3">Three in a row wins; a full board is a draw.</rule>
+  </rules>
+  <tips>
+    <tip>Start in the centre or a corner.</tip>
+    <tip>Always block when your opponent has two in a row.</tip>
+    <tip>Create a fork: two ways to win at once.</tip>
+  </tips>
+</game>

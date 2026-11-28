@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game name="Scrabble">
+  <description>A word game where players score points by building words on a board.</description>
+  <rules>
+    <rule id="1">Words must connect to existing words.</rule>
+    <rule id="2">The first word crosses the centre star.</rule>
+    <rule id="3">Using all 7 tiles gives a 50 point bonus.</rule>
+  </rules>
+  <tips>
+    <tip>Learn short words that use Q, Z, J and X.</tip>
+    <tip>Save the S tile for a high-scoring play.</tip>
+    <tip>Place high-value letters on premium squares.</tip>
+  </tips>
+</game>

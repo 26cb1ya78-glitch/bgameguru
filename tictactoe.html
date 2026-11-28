@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic Tac Toe | BGameguru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>❌⭕ Learn Tic Tac Toe</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chess.html">Chess</a></li>
+        <li><a href="carrom.html">Carrom</a></li>
+        <li><a href="ludo.html">Ludo</a></li>
+        <li><a href="scrabble.html">Scrabble</a></li>
+        <li><a href="tictactoe.html">Tic Tac Toe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>What is Tic Tac Toe?</h2>
+      <p>Tic Tac Toe is a two-player game on a 3×3 grid. One player is X, the other is O. The first to place three marks in a row wins.</p>
+    </section>
+    <section class="card">
+      <h2>Rules (click to open)</h2>
+      <div id="rules">
+        <article class="rule"><button class="rule-btn">1. Setup</button><div class="rule-body"><ul><li>Draw a 3×3 grid.</li><li>X goes first, then players alternate.</li></ul></div></article>
+        <article class="rule"><button class="rule-btn">2. Winning</button><div class="rule-body"><ul><li>Get 3 marks in a row: horizontal, vertical or diagonal.</li><li>If all 9 squares fill with no winner, it is a draw.</li></ul></div></article>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Play the Game (2 players)</h2>
+      <p id="status">Player X's turn</p>
+      <div id="ttt" class="ttt-board"></div>
+      <p>Score &mdash; X: <span id="xScore">0</span> | O: <span id="oScore">0</span> | Draws: <span id="dScore">0</span></p>
+      <button id="newGame">New Game</button>
+    </section>
+    <section class="card">
+      <h2>Quick Reference</h2>
+      <table>
+        <thead><tr><th>Move</th><th>Why it helps</th></tr></thead>
+        <tbody>
+          <tr><td>Take the centre</td><td>It is part of 4 winning lines</td></tr>
+          <tr><td>Take a corner</td><td>Each corner is part of 3 winning lines</td></tr>
+          <tr><td>Block the opponent</td><td>Stops a two-in-a-row from winning</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2>Strategy Tips</h2>
+      <button id="tipBtn" data-xml="tictactoe.xml">Show a Random Tip</button>
+      <p id="tipText">Click the button to load a tip from the XML file.</p>
+    </section>
+    <section class="card">
+      <h2>Test Yourself</h2>
+      <form id="quizForm" novalidate data-answers='{"q1":"c","q2":"b","q3":"a"}'>
+        <label for="pname">Your name:</label>
+        <input type="text" id="pname" placeholder="Enter your name">
+        <fieldset><legend>Q1. How big is the grid?</legend>
+          <label><input type="radio" name="q1" value="a"> 2×2</label>
+          <label><input type="radio" name="q1" value="b"> 4×4</label>
+          <label><input type="radio" name="q1" value="c"> 3×3</label>
+        </fieldset>
+        <fieldset><legend>Q2. Which square is part of the most winning lines?</legend>
+          <label><input type="radio" name="q2" value="a"> Corner</label>
+          <label><input type="radio" name="q2" value="b"> Centre</label>
+          <label><input type="radio" name="q2" value="c"> Edge</label>
+        </fieldset>
+        <fieldset><legend>Q3. What happens if all squares fill with no winner?</legend>
+          <label><input type="radio" name="q3" value="a"> Draw</label>
+          <label><input type="radio" name="q3" value="b"> X wins</label>
+          <label><input type="radio" name="q3" value="c"> O wins</label>
+        </fieldset>
+        <button type="submit">Submit Quiz</button>
+        <p id="error" class="error"></p>
+        <p id="result"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 BGameguru</p></footer>
+  <script src="common.js"></script>
+  <script src="tictactoe.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game name="Chess">
+  <description>A two-player strategy game where the goal is to checkmate the opponent's king.</description>
+  <rules>
+    <rule id="1">White moves first.</rule>
+    <rule id="2">Each piece moves in its own way.</rule>
+    <rule id="3">Checkmate ends the game.</rule>
+  </rules>
+  <tips>
+    <tip>Control the centre squares early.</tip>
+    <tip>Develop knights and bishops before moving the queen.</tip>
+    <tip>Castle early to keep your king safe.</tip>
+  </tips>
+</game>

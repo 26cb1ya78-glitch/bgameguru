@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn Ludo | BGameguru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎲 Learn Ludo</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chess.html">Chess</a></li>
+        <li><a href="carrom.html">Carrom</a></li>
+        <li><a href="ludo.html" class="active">Ludo</a></li>
+        <li><a href="scrabble.html">Scrabble</a></li>
+        <li><a href="tictactoe.html">Tic Tac Toe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>What is Ludo?</h2>
+      <p>Ludo is a race game for 2–4 players. Each player has four tokens and tries to bring all of them from the home yard around the board to the centre before the opponents do.</p>
+    </section>
+
+    <section class="card">
+      <h2>Rules (click to open)</h2>
+      <div id="rules">
+        <article class="rule">
+          <button class="rule-btn">1. Setup</button>
+          <div class="rule-body"><ul>
+            <li>Each player picks a colour: red, green, yellow or blue.</li>
+            <li>All four tokens start in the home yard.</li>
+            <li>Highest dice roll starts; play goes clockwise.</li>
+          </ul></div>
+        </article>
+        <article class="rule">
+          <button class="rule-btn">2. Moving</button>
+          <div class="rule-body"><ul>
+            <li>Roll a <strong>6</strong> to bring a token out onto the start square.</li>
+            <li>Move a token forward by the number rolled.</li>
+            <li>Rolling a 6 gives you another turn.</li>
+          </ul></div>
+        </article>
+        <article class="rule">
+          <button class="rule-btn">3. Capturing</button>
+          <div class="rule-body"><ul>
+            <li>Landing on an opponent's token sends it back to its yard.</li>
+            <li>Tokens on safe (star) squares cannot be captured.</li>
+          </ul></div>
+        </article>
+        <article class="rule">
+          <button class="rule-btn">4. Winning</button>
+          <div class="rule-body"><ul>
+            <li>Enter the home column after one full lap.</li>
+            <li>A token needs an exact roll to reach the centre.</li>
+            <li>First player to bring all four tokens home wins.</li>
+          </ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Interactive Board: click any part</h2>
+      <div id="ludoBoard" class="ludo-board"></div>
+      <p id="ludoInfo" class="board-info">Click a square, a yard or a token to see what it does.</p>
+    </section>
+    <section class="card">
+      <h2>Try the Dice</h2>
+      <div class="dice-area">
+        <div id="dice" aria-live="polite">🎲</div>
+        <button id="rollBtn">Roll Dice</button>
+      </div>
+      <p id="diceMsg">Roll to see what you can do!</p>
+      <p>Rolls: <span id="rollCount">0</span> | Sixes: <span id="sixCount">0</span></p>
+    </section>
+
+    <section class="card">
+      <h2>Quick Reference</h2>
+      <table>
+        <thead><tr><th>Roll</th><th>What you can do</th></tr></thead>
+        <tbody>
+          <tr><td>1–5</td><td>Move one token forward</td></tr>
+          <tr><td>6</td><td>Release a token or move, then roll again</td></tr>
+          <tr><td>Exact number</td><td>Needed to enter the centre</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Strategy Tips</h2>
+      <button id="tipBtn">Show a Random Tip</button>
+      <p id="tipText">Click the button to load a tip from the XML file.</p>
+    </section>
+
+    <section class="card">
+      <h2>Test Yourself</h2>
+      <form id="quizForm" novalidate>
+        <label for="pname">Your name:</label>
+        <input type="text" id="pname" placeholder="Enter your name">
+
+        <fieldset>
+          <legend>Q1. What do you need to roll to bring a token out?</legend>
+          <label><input type="radio" name="q1" value="a"> 1</label>
+          <label><input type="radio" name="q1" value="b"> 6</label>
+          <label><input type="radio" name="q1" value="c"> Any number</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Q2. What happens when you land on an opponent's token?</legend>
+          <label><input type="radio" name="q2" value="a"> It goes back to its yard</label>
+          <label><input type="radio" name="q2" value="b"> Nothing</label>
+          <label><input type="radio" name="q2" value="c"> You lose a turn</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Q3. How many tokens does each player have?</legend>
+          <label><input type="radio" name="q3" value="a"> Two</label>
+          <label><input type="radio" name="q3" value="b"> Three</label>
+          <label><input type="radio" name="q3" value="c"> Four</label>
+        </fieldset>
+
+        <button type="submit">Submit Quiz</button>
+        <p id="error" class="error"></p>
+        <p id="result"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 BGameguru</p></footer>
+  <script src="ludo.js"></script>
+</body>
+</html>
